@@ -88,7 +88,7 @@ function renderAudioList() {
         };
         checkSavedTime();
 
-        saveBtn.addEventListener('click', (e) => {
+        saveBtn.addEventListener('click', async (e) => {
             e.stopPropagation(); // Ngăn sự kiện click phát bài
             let timeToSave = 0;
             if (currentTrackId === item.id) {
@@ -102,9 +102,24 @@ function renderAudioList() {
                     return;
                 }
             }
+            // Lưu vào localStorage
             localStorage.setItem(`saved_bookmark_${item.id}`, timeToSave);
             checkSavedTime();
-            // alert(`Đã lưu thời gian: ${formatTime(timeToSave)} cho bài "${item.title}"`);
+
+            // Lưu lên Firebase Cloud Firestore (giữ nguyên mọi chức năng hiện tại)
+            if (typeof db !== 'undefined') {
+                try {
+                    await db.collection('bookmarks').doc(item.id.toString()).set({
+                        trackId: item.id,
+                        title: item.title,
+                        savedTime: timeToSave,
+                        updatedAt: firebase.firestore.FieldValue.serverTimestamp()
+                    }, { merge: true });
+                    console.log(`[Firebase] Đã lưu mốc thời gian ${formatTime(timeToSave)} của "${item.title}" lên Firebase.`);
+                } catch (err) {
+                    console.error('[Firebase] Lỗi khi lưu lên Firebase:', err);
+                }
+            }
         });
 
         restoreBtn.addEventListener('click', (e) => {
@@ -211,35 +226,48 @@ function playTrack(trackId) {
 
     // Nạp source mới
     globalAudio.src = track.src;
-    
-    // Đợi loadedmetadata thì mới set thời gian và play
-    globalAudio.addEventListener('loadedmetadata', function onLoaded() {
-        // Chỉ chạy 1 lần khi load source mới
-        globalAudio.removeEventListener('loadedmetadata', onLoaded);
-        
-        // Cập nhật lại tốc độ phát vì trình duyệt có thể reset khi đổi source
+    globalAudio.load(); // Buộc iOS nạp lại audio element
+
+    // Gọi play() TRỰC TIẾP trong hàm click để vượt qua cơ chế Autoplay restriction của iOS Safari
+    const playPromise = globalAudio.play();
+
+    const applySavedTimeAndSpeed = () => {
+        // Cập nhật tốc độ phát
         const savedSpeed = localStorage.getItem(SPEED_KEY);
         if (savedSpeed !== null) {
             globalAudio.playbackRate = parseFloat(savedSpeed);
         }
-        
+
         const storageKey = `history_${trackId}`;
         const savedTime = localStorage.getItem(storageKey);
         
+        let targetTime = 30; // Mặc định bỏ qua 30s đầu
         if (savedTime !== null && !isNaN(savedTime)) {
             const timeToSeek = parseFloat(savedTime);
-            if (timeToSeek > 0 && timeToSeek < globalAudio.duration) {
-                // Bỏ qua 30s đầu (quảng cáo)
-                globalAudio.currentTime = Math.max(30, timeToSeek);
-            } else {
-                globalAudio.currentTime = 30;
+            if (timeToSeek > 0 && timeToSeek < (globalAudio.duration || Infinity)) {
+                targetTime = Math.max(30, timeToSeek);
             }
-        } else {
-            globalAudio.currentTime = 30; // Bỏ qua 30s đầu
         }
         
-        globalAudio.play().catch(e => console.log("Auto-play prevented by browser: ", e));
-    });
+        if (globalAudio.currentTime < targetTime) {
+            globalAudio.currentTime = targetTime;
+        }
+    };
+
+    if (globalAudio.readyState >= 1) {
+        applySavedTimeAndSpeed();
+    } else {
+        globalAudio.addEventListener('loadedmetadata', function onLoaded() {
+            globalAudio.removeEventListener('loadedmetadata', onLoaded);
+            applySavedTimeAndSpeed();
+        });
+    }
+
+    if (playPromise !== undefined) {
+        playPromise.catch(e => {
+            console.log("iOS/Browser play exception: ", e);
+        });
+    }
 }
 
 // Hàm format thời gian (giây) sang dạng MM:SS

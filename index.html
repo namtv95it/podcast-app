@@ -157,12 +157,28 @@
                     </button>
                 </div>
                 
-                <!-- Thẻ audio ẩn -->
-                <audio id="global-audio" class="hidden" preload="metadata"></audio>
+                <!-- Thẻ audio ẩn (Tối ưu cho iOS) -->
+                <audio id="global-audio" class="hidden" preload="auto" playsinline webkit-playsinline></audio>
             </div>
             
         </div>
     </div>
+
+    <!-- Firebase App & Firestore SDKs -->
+    <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-firestore-compat.js"></script>
+    <script>
+        const firebaseConfig = {
+            apiKey: "AIzaSyC9NBlTH_UStt0Y_Ex9ftwzIOYBj9dJI-I",
+            authDomain: "lovin-c69f3.firebaseapp.com",
+            projectId: "lovin-c69f3",
+            storageBucket: "lovin-c69f3.firebasestorage.app",
+            messagingSenderId: "730119079486",
+            appId: "1:730119079486:web:4fa00525fde83d392d736f"
+        };
+        firebase.initializeApp(firebaseConfig);
+        const db = firebase.firestore();
+    </script>
 
     <!-- Gọi file data.js TRƯỚC để lấy dữ liệu -->
     <script src="js/data.js"></script>
