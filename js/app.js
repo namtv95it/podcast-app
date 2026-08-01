@@ -72,6 +72,7 @@ function renderAudioList() {
         saveBtn.title = 'Lưu thời gian hiện tại';
 
         const restoreBtn = document.createElement('button');
+        restoreBtn.id = `restore-btn-${item.id}`;
         restoreBtn.className = 'flex items-center gap-1 px-2 py-1.5 text-xs font-medium text-orange-600 bg-orange-100 hover:bg-orange-200 dark:text-orange-400 dark:bg-orange-900/30 dark:hover:bg-orange-900/50 rounded transition-colors flex-shrink-0';
         
         const checkSavedTime = () => {
@@ -687,10 +688,42 @@ function setupTheme() {
     });
 }
 
+// Tải bookmarks từ Firebase Firestore về và đồng bộ vào UI
+async function loadBookmarksFromFirebase() {
+    if (typeof db === 'undefined') return;
+    try {
+        const snapshot = await db.collection('bookmarks').get();
+        snapshot.forEach(doc => {
+            const data = doc.data();
+            if (data && data.trackId && data.savedTime !== undefined) {
+                const trackId = data.trackId;
+                const savedTime = data.savedTime;
+                
+                // Đồng bộ vào localStorage
+                localStorage.setItem(`saved_bookmark_${trackId}`, savedTime);
+                
+                // Cập nhật lại giao diện nút restore (nếu đã render)
+                const restoreBtn = document.getElementById(`restore-btn-${trackId}`);
+                if (restoreBtn) {
+                    restoreBtn.style.display = 'inline-flex';
+                    restoreBtn.innerHTML = `<svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 10h10a8 8 0 018 8v2M3 10l6 6m-6-6l6-6" />
+                    </svg><span>${formatTime(parseFloat(savedTime))}</span>`;
+                    restoreBtn.title = 'Hoàn tác thời gian đã lưu';
+                }
+            }
+        });
+        console.log('[Firebase] Đã tải và đồng bộ xong tất cả bookmarks từ Firebase');
+    } catch (err) {
+        console.error('[Firebase] Lỗi khi tải bookmarks từ Firebase:', err);
+    }
+}
+
 // Khởi chạy ứng dụng
 document.addEventListener('DOMContentLoaded', () => {
     setupTheme();
     renderAudioList();
     setupGlobalPlayer();
     restoreSession();
+    loadBookmarksFromFirebase();
 });
