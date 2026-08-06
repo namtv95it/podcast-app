@@ -1,91 +1,6 @@
 // Dữ liệu danh sách audio/podcast
 const audioData = [
     {
-        id: 'tap_251',
-        title: 'Tập 251 (Chương 1465 - 1469)',
-        src: 'https://github.com/namtv95it/podcast-app/releases/download/v1.0.1/Pham.Nhan.Tu.Tien.-.T.p.251.Ch.ng.1465.-.1469.m4a'
-    },
-    {
-        id: 'tap_252',
-        title: 'Tập 252 (Chương 1470 - 1475)',
-        src: 'https://github.com/namtv95it/podcast-app/releases/download/v1.0.1/Pham.Nhan.Tu.Tien.-.T.p.252.Ch.ng.1470.-.1475.m4a'
-    },
-    {
-        id: 'tap_253',
-        title: 'Tập 253 (Chương 1476 - 1479)',
-        src: 'https://github.com/namtv95it/podcast-app/releases/download/v1.0.1/Pham.Nhan.Tu.Tien.-.T.p.253.Ch.ng.1476.-.1479.m4a'
-    },
-    {
-        id: 'tap_254',
-        title: 'Tập 254 (Chương 1481 - 1485)',
-        src: 'https://github.com/namtv95it/podcast-app/releases/download/v1.0.1/Pham.Nhan.Tu.Tien.-.T.p.254.Ch.ng.1481.-.1485.m4a'
-    },
-    {
-        id: 'tap_255',
-        title: 'Tập 255 (Chương 1486 - 1490)',
-        src: 'https://github.com/namtv95it/podcast-app/releases/download/v1.0.1/Pham.Nhan.Tu.Tien.-.T.p.255.Ch.ng.1486.-.1490.m4a'
-    },
-    {
-        id: 'tap_256',
-        title: 'Tập 256 (Chương 1491 - 1495)',
-        src: 'https://github.com/namtv95it/podcast-app/releases/download/v1.0.1/Pham.Nhan.Tu.Tien.-.T.p.256.Ch.ng.1491.-.1495.m4a'
-    },
-    {
-        id: 'tap_257',
-        title: 'Tập 257 (Chương 1496 - 1500)',
-        src: 'https://github.com/namtv95it/podcast-app/releases/download/v1.0.1/Pham.Nhan.Tu.Tien.-.T.p.257.Ch.ng.1496.-.1500.m4a'
-    },
-    {
-        id: 'tap_258',
-        title: 'Tập 258 (Chương 1501 - 1505)',
-        src: 'https://github.com/namtv95it/podcast-app/releases/download/v1.0.1/Pham.Nhan.Tu.Tien.-.T.p.258.Ch.ng.1501.-.1505.m4a'
-    },
-    {
-        id: 'tap_259',
-        title: 'Tập 259 (Chương 1506 - 1510)',
-        src: 'https://github.com/namtv95it/podcast-app/releases/download/v1.0.1/Pham.Nhan.Tu.Tien.-.T.p.259.Ch.ng.1506.-.1510.m4a'
-    },
-    {
-        id: 'tap_260',
-        title: 'Tập 260 (Chương 1511 - 1515)',
-        src: 'https://github.com/namtv95it/podcast-app/releases/download/v1.0.1/Pham.Nhan.Tu.Tien.-.T.p.260.Ch.ng.1511.-.1515.m4a'
-    },
-    {
-        id: 'tap_261',
-        title: 'Tập 261 (Chương 1516 - 1520)',
-        src: 'https://github.com/namtv95it/podcast-app/releases/download/v1.0.1/Pham.Nhan.Tu.Tien.-.T.p.261.Ch.ng.1516.-.1520.m4a'
-    },
-    {
-        id: 'tap_262',
-        title: 'Tập 262 (Chương 1521 - 1525)',
-        src: 'https://github.com/namtv95it/podcast-app/releases/download/v1.0.1/Pham.Nhan.Tu.Tien.-.T.p.262.Ch.ng.1521.-.1525.m4a'
-    },
-    {
-        id: 'tap_263',
-        title: 'Tập 263 (Chương 1526 - 1530)',
-        src: 'https://github.com/namtv95it/podcast-app/releases/download/v1.0.1/Pham.Nhan.Tu.Tien.-.T.p.263.Ch.ng.1526.-.1530.m4a'
-    },
-    {
-        id: 'tap_264',
-        title: 'Tập 264 (Chương 1531 - 1535)',
-        src: 'https://github.com/namtv95it/podcast-app/releases/download/v1.0.1/Pham.Nhan.Tu.Tien.-.T.p.264.Ch.ng.1531.-.1535.m4a'
-    },
-    {
-        id: 'tap_265',
-        title: 'Tập 265 (Chương 1536 - 1540)',
-        src: 'https://github.com/namtv95it/podcast-app/releases/download/v1.0.1/Pham.Nhan.Tu.Tien.-.T.p.265.Ch.ng.1536.-.1540.m4a'
-    },
-    {
-        id: 'tap_266',
-        title: 'Tập 266 (Chương 1541 - 1545)',
-        src: 'https://github.com/namtv95it/podcast-app/releases/download/v1.0.1/Pham.Nhan.Tu.Tien.-.T.p.266.Ch.ng.1541.-.1545.m4a'
-    },
-    {
-        id: 'tap_267',
-        title: 'Tập 267 (Chương 1546 - 1549)',
-        src: 'https://github.com/namtv95it/podcast-app/releases/download/v1.0.1/Pham.Nhan.Tu.Tien.-.T.p.267.Ch.ng.1546.-.1549.m4a'
-    },
-    {
         id: 'tap_268',
         title: 'Tập 268 (Chương 1550 - 1554)',
         src: 'https://github.com/namtv95it/podcast-app/releases/download/v1.0.1/Pham.Nhan.Tu.Tien.-.T.p.268.Ch.ng.1550.-.1554.m4a'
@@ -99,5 +14,155 @@ const audioData = [
         id: 'tap_270',
         title: 'Tập 270 (Chương 1560 - 1564)',
         src: 'https://github.com/namtv95it/podcast-app/releases/download/v1.0.1/Pham.Nhan.Tu.Tien.-.T.p.270.Ch.ng.1560.-.1564.m4a'
+    },
+    {
+        id: 'tap_271',
+        title: 'Tập 271 (Chương 1565 - 1569)',
+        src: 'https://github.com/namtv95it/podcast-app/releases/download/v1.0.2/Pham.Nhan.Tu.Tien.-.T.p.271.Ch.ng.1565.-.1569.m4a'
+    },
+    {
+        id: 'tap_272',
+        title: 'Tập 272 (Chương 1570 - 1574)',
+        src: 'https://github.com/namtv95it/podcast-app/releases/download/v1.0.2/Pham.Nhan.Tu.Tien.-.T.p.272.Ch.ng.1570.-.1574.m4a'
+    },
+    {
+        id: 'tap_273',
+        title: 'Tập 273 (Chương 1575 - 1579)',
+        src: 'https://github.com/namtv95it/podcast-app/releases/download/v1.0.2/Pham.Nhan.Tu.Tien.-.T.p.273.Ch.ng.1575.-.1579.m4a'
+    },
+    {
+        id: 'tap_274',
+        title: 'Tập 274 (Chương 1580 - 1584)',
+        src: 'https://github.com/namtv95it/podcast-app/releases/download/v1.0.2/Pham.Nhan.Tu.Tien.-.T.p.274.Ch.ng.1580.-.1584.m4a'
+    },
+    {
+        id: 'tap_275',
+        title: 'Tập 275 (Chương 1585 - 1589)',
+        src: 'https://github.com/namtv95it/podcast-app/releases/download/v1.0.2/Pham.Nhan.Tu.Tien.-.T.p.275.Ch.ng.1585.-.1589.m4a'
+    },
+    {
+        id: 'tap_276',
+        title: 'Tập 276 (Chương 1590 - 1595)',
+        src: 'https://github.com/namtv95it/podcast-app/releases/download/v1.0.2/Pham.Nhan.Tu.Tien.-.T.p.276.Ch.ng.1590.-.1595.m4a'
+    },
+    {
+        id: 'tap_277',
+        title: 'Tập 277 (Chương 1596 - 1600)',
+        src: 'https://github.com/namtv95it/podcast-app/releases/download/v1.0.2/Pham.Nhan.Tu.Tien.-.T.p.277.Ch.ng.1596.-.1600.m4a'
+    },
+    {
+        id: 'tap_278',
+        title: 'Tập 278 (Chương 1601 - 1605)',
+        src: 'https://github.com/namtv95it/podcast-app/releases/download/v1.0.2/Pham.Nhan.Tu.Tien.-.T.p.278.Ch.ng.1601.-.1605.m4a'
+    },
+    {
+        id: 'tap_279',
+        title: 'Tập 279 (Chương 1606 - 1610)',
+        src: 'https://github.com/namtv95it/podcast-app/releases/download/v1.0.2/Pham.Nhan.Tu.Tien.-.T.p.279.Ch.ng.1606.-.1610.m4a'
+    },
+    {
+        id: 'tap_280',
+        title: 'Tập 280 (Chương 1611 - 1615)',
+        src: 'https://github.com/namtv95it/podcast-app/releases/download/v1.0.2/Pham.Nhan.Tu.Tien.-.T.p.280.Ch.ng.1611.-.1615.m4a'
+    },
+    {
+        id: 'tap_281',
+        title: 'Tập 281 (Chương 1616 - 1618)',
+        src: 'https://github.com/namtv95it/podcast-app/releases/download/v1.0.2/Pham.Nhan.Tu.Tien.-.T.p.281.Ch.ng.1616.-.1618.m4a'
+    },
+    {
+        id: 'tap_282',
+        title: 'Tập 282 (Chương 1619 - 1623)',
+        src: 'https://github.com/namtv95it/podcast-app/releases/download/v1.0.2/Pham.Nhan.Tu.Tien.-.T.p.282.Ch.ng.1619.-.1623.m4a'
+    },
+    {
+        id: 'tap_283',
+        title: 'Tập 283 (Chương 1624 - 1628)',
+        src: 'https://github.com/namtv95it/podcast-app/releases/download/v1.0.2/Pham.Nhan.Tu.Tien.-.T.p.283.Ch.ng.1624.-.1628.m4a'
+    },
+    {
+        id: 'tap_284',
+        title: 'Tập 284 (Chương 1629 - 1633)',
+        src: 'https://github.com/namtv95it/podcast-app/releases/download/v1.0.2/Pham.Nhan.Tu.Tien.-.T.p.284.Ch.ng.1629.-.1633.m4a'
+    },
+    {
+        id: 'tap_285',
+        title: 'Tập 285 (Chương 1634 - 1638)',
+        src: 'https://github.com/namtv95it/podcast-app/releases/download/v1.0.2/Pham.Nhan.Tu.Tien.-.T.p.285.Ch.ng.1634.-.1638.m4a'
+    },
+    {
+        id: 'tap_286',
+        title: 'Tập 286 (Chương 1639 - 1643)',
+        src: 'https://github.com/namtv95it/podcast-app/releases/download/v1.0.2/Pham.Nhan.Tu.Tien.-.T.p.286.Ch.ng.1639.-.1643.m4a'
+    },
+    {
+        id: 'tap_287',
+        title: 'Tập 287 (Chương 1644 - 1648)',
+        src: 'https://github.com/namtv95it/podcast-app/releases/download/v1.0.2/Pham.Nhan.Tu.Tien.-.T.p.287.Ch.ng.1644.-.1648.m4a'
+    },
+    {
+        id: 'tap_288',
+        title: 'Tập 288 (Chương 1649 - 1653)',
+        src: 'https://github.com/namtv95it/podcast-app/releases/download/v1.0.2/Pham.Nhan.Tu.Tien.-.T.p.288.Ch.ng.1649.-.1653.m4a'
+    },
+    {
+        id: 'tap_289',
+        title: 'Tập 289 (Chương 1654 - 1658)',
+        src: 'https://github.com/namtv95it/podcast-app/releases/download/v1.0.2/Pham.Nhan.Tu.Tien.-.T.p.289.Ch.ng.1654.-.1658.m4a'
+    },
+    {
+        id: 'tap_290',
+        title: 'Tập 290 (Chương 1659 - 1663)',
+        src: 'https://github.com/namtv95it/podcast-app/releases/download/v1.0.2/Pham.Nhan.Tu.Tien.-.T.p.290.Ch.ng.1659.-.1663.m4a'
+    },
+    {
+        id: 'tap_291',
+        title: 'Tập 291 (Chương 1664 - 1668)',
+        src: 'https://github.com/namtv95it/podcast-app/releases/download/v1.0.2/Pham.Nhan.Tu.Tien.-.T.p.291.Ch.ng.1664.-.1668.m4a'
+    },
+    {
+        id: 'tap_292',
+        title: 'Tập 292 (Chương 1669 - 1674)',
+        src: 'https://github.com/namtv95it/podcast-app/releases/download/v1.0.2/Pham.Nhan.Tu.Tien.-.T.p.292.Ch.ng.1669.-.1674.m4a'
+    },
+    {
+        id: 'tap_293',
+        title: 'Tập 293 (Chương 1675 - 1679)',
+        src: 'https://github.com/namtv95it/podcast-app/releases/download/v1.0.2/Pham.Nhan.Tu.Tien.-.T.p.293.Ch.ng.1675.-.1679.m4a'
+    },
+    {
+        id: 'tap_294',
+        title: 'Tập 294 (Chương 1680 - 1684)',
+        src: 'https://github.com/namtv95it/podcast-app/releases/download/v1.0.2/Pham.Nhan.Tu.Tien.-.T.p.294.Ch.ng.1680.-.1684.m4a'
+    },
+    {
+        id: 'tap_295',
+        title: 'Tập 295 (Chương 1685 - 1689)',
+        src: 'https://github.com/namtv95it/podcast-app/releases/download/v1.0.2/Pham.Nhan.Tu.Tien.-.T.p.295.Ch.ng.1685.-.1689.m4a'
+    },
+    {
+        id: 'tap_296',
+        title: 'Tập 296 (Chương 1690 - 1694)',
+        src: 'https://github.com/namtv95it/podcast-app/releases/download/v1.0.2/Pham.Nhan.Tu.Tien.-.T.p.296.Ch.ng.1690.-.1694.m4a'
+    },
+    {
+        id: 'tap_297',
+        title: 'Tập 297 (Chương 1695 - 1699)',
+        src: 'https://github.com/namtv95it/podcast-app/releases/download/v1.0.2/Pham.Nhan.Tu.Tien.-.T.p.297.Ch.ng.1695.-.1699.m4a'
+    },
+    {
+        id: 'tap_298',
+        title: 'Tập 298 (Chương 1700 - 1703)',
+        src: 'https://github.com/namtv95it/podcast-app/releases/download/v1.0.2/Pham.Nhan.Tu.Tien.-.T.p.298.Ch.ng.1700.-.1703.m4a'
+    },
+    {
+        id: 'tap_299',
+        title: 'Tập 299 (Chương 1704 - 1708)',
+        src: 'https://github.com/namtv95it/podcast-app/releases/download/v1.0.2/Pham.Nhan.Tu.Tien.-.T.p.299.Ch.ng.1704.-.1708.m4a'
+    },
+    {
+        id: 'tap_300',
+        title: 'Tập 300 (Chương 1709 - 1713)',
+        src: 'https://github.com/namtv95it/podcast-app/releases/download/v1.0.2/Pham.Nhan.Tu.Tien.-.T.p.300.Ch.ng.1709.-.1713.m4a'
     }
 ];
