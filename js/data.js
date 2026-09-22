@@ -1,101 +1,6 @@
 // Dữ liệu danh sách audio/podcast
 const audioData = [
     {
-        id: 'tap_300',
-        title: 'Tập 300 (Chương 1709 - 1713)',
-        src: 'https://github.com/namtv95it/podcast-app/releases/download/v1.0.2/Pham.Nhan.Tu.Tien.-.T.p.300.Ch.ng.1709.-.1713.m4a'
-    },
-    {
-        id: 'tap_301',
-        title: 'Tập 301 (Chương 1714 - 1718)',
-        src: 'https://github.com/namtv95it/podcast-app/releases/download/v.1.0.3/Pham.Nhan.Tu.Tien.-.T.p.301.Ch.ng.1714.-.1718.m4a'
-    },
-    {
-        id: 'tap_302',
-        title: 'Tập 302 (Chương 1719 - 1723)',
-        src: 'https://github.com/namtv95it/podcast-app/releases/download/v.1.0.3/Pham.Nhan.Tu.Tien.-.T.p.302.Ch.ng.1719.-.1723.m4a'
-    },
-    {
-        id: 'tap_303',
-        title: 'Tập 303 (Chương 1724 - 1728)',
-        src: 'https://github.com/namtv95it/podcast-app/releases/download/v.1.0.3/Pham.Nhan.Tu.Tien.-.T.p.303.Ch.ng.1724.-.1728.m4a'
-    },
-    {
-        id: 'tap_304',
-        title: 'Tập 304 (Chương 1729 - 1733)',
-        src: 'https://github.com/namtv95it/podcast-app/releases/download/v.1.0.3/Pham.Nhan.Tu.Tien.-.T.p.304.Ch.ng.1729.-.1733.m4a'
-    },
-    {
-        id: 'tap_305',
-        title: 'Tập 305 (Chương 1734 - 1738)',
-        src: 'https://github.com/namtv95it/podcast-app/releases/download/v.1.0.3/Pham.Nhan.Tu.Tien.-.T.p.305.Ch.ng.1734.-.1738.m4a'
-    },
-    {
-        id: 'tap_306',
-        title: 'Tập 306 (Chương 1739 - 1743)',
-        src: 'https://github.com/namtv95it/podcast-app/releases/download/v.1.0.3/Pham.Nhan.Tu.Tien.-.T.p.306.Ch.ng.1739.-.1743.m4a'
-    },
-    {
-        id: 'tap_307',
-        title: 'Tập 307 (Chương 1744 - 1748)',
-        src: 'https://github.com/namtv95it/podcast-app/releases/download/v.1.0.3/Pham.Nhan.Tu.Tien.-.T.p.307.Ch.ng.1744.-.1748.m4a'
-    },
-    {
-        id: 'tap_308',
-        title: 'Tập 308 (Chương 1749 - 1753)',
-        src: 'https://github.com/namtv95it/podcast-app/releases/download/v.1.0.3/Pham.Nhan.Tu.Tien.-.T.p.308.Ch.ng.1749.-.1753.m4a'
-    },
-    {
-        id: 'tap_309',
-        title: 'Tập 309 (Chương 1754 - 1759)',
-        src: 'https://github.com/namtv95it/podcast-app/releases/download/v.1.0.3/Pham.Nhan.Tu.Tien.-.T.p.309.Ch.ng.1754.-.1759.m4a'
-    },
-    {
-        id: 'tap_310',
-        title: 'Tập 310 (Chương 1760 - 1764)',
-        src: 'https://github.com/namtv95it/podcast-app/releases/download/v.1.0.3/Pham.Nhan.Tu.Tien.-.T.p.310.Ch.ng.1760.-.1764.m4a'
-    },
-    {
-        id: 'tap_311',
-        title: 'Tập 311 (Chương 1765 - 1769)',
-        src: 'https://github.com/namtv95it/podcast-app/releases/download/v.1.0.3/Pham.Nhan.Tu.Tien.-.T.p.311.Ch.ng.1765.-.1769.m4a'
-    },
-    {
-        id: 'tap_312',
-        title: 'Tập 312 (Chương 1770 - 1774)',
-        src: 'https://github.com/namtv95it/podcast-app/releases/download/v.1.0.3/Pham.Nhan.Tu.Tien.-.T.p.312.Ch.ng.1770.-.1774.m4a'
-    },
-    {
-        id: 'tap_313',
-        title: 'Tập 313 (Chương 1775 - 1778)',
-        src: 'https://github.com/namtv95it/podcast-app/releases/download/v.1.0.3/Pham.Nhan.Tu.Tien.-.T.p.313.Ch.ng.1775.-.1778.m4a'
-    },
-    {
-        id: 'tap_314',
-        title: 'Tập 314 (Chương 1779 - 1783)',
-        src: 'https://github.com/namtv95it/podcast-app/releases/download/v.1.0.3/Pham.Nhan.Tu.Tien.-.T.p.314.Ch.ng.1779.-.1783.m4a'
-    },
-    {
-        id: 'tap_315',
-        title: 'Tập 315 (Chương 1784 - 1788)',
-        src: 'https://github.com/namtv95it/podcast-app/releases/download/v.1.0.3/Pham.Nhan.Tu.Tien.-.T.p.315.Ch.ng.1784.-.1788.m4a'
-    },
-    {
-        id: 'tap_316',
-        title: 'Tập 316 (Chương 1789 - 1793)',
-        src: 'https://github.com/namtv95it/podcast-app/releases/download/v.1.0.3/Pham.Nhan.Tu.Tien.-.T.p.316.Ch.ng.1789.-.1793.m4a'
-    },
-    {
-        id: 'tap_317',
-        title: 'Tập 317 (Chương 1794 - 1798)',
-        src: 'https://github.com/namtv95it/podcast-app/releases/download/v.1.0.3/Pham.Nhan.Tu.Tien.-.T.p.317.Ch.ng.1794.-.1798.m4a'
-    },
-    {
-        id: 'tap_318',
-        title: 'Tập 318 (Chương 1799 - 1803)',
-        src: 'https://github.com/namtv95it/podcast-app/releases/download/v.1.0.3/Pham.Nhan.Tu.Tien.-.T.p.318.Ch.ng.1799.-.1803.m4a'
-    },
-    {
         id: 'tap_319',
         title: 'Tập 319 (Chương 1804 - 1807)',
         src: 'https://github.com/namtv95it/podcast-app/releases/download/v.1.0.3/Pham.Nhan.Tu.Tien.-.T.p.319.Ch.ng.1804.-.1807.m4a'
@@ -104,5 +9,105 @@ const audioData = [
         id: 'tap_320',
         title: 'Tập 320 (Chương 1808 - 1811)',
         src: 'https://github.com/namtv95it/podcast-app/releases/download/v.1.0.3/Pham.Nhan.Tu.Tien.-.T.p.320.Ch.ng.1808.-.1811.m4a'
+    },
+    {
+        id: 'tap_321',
+        title: 'Tập 321 (Chương 1812 - 1816)',
+        src: 'https://github.com/namtv95it/podcast-app/releases/download/v.1.0.4/Pham.Nhan.Tu.Tien.-.T.p.321.Ch.ng.1812.-.1816.m4a'
+    },
+    {
+        id: 'tap_322',
+        title: 'Tập 322 (Chương 1817 - 1821)',
+        src: 'https://github.com/namtv95it/podcast-app/releases/download/v.1.0.4/Pham.Nhan.Tu.Tien.-.T.p.322.Ch.ng.1817.-.1821.m4a'
+    },
+    {
+        id: 'tap_323',
+        title: 'Tập 323 (Chương 1822 - 1827)',
+        src: 'https://github.com/namtv95it/podcast-app/releases/download/v.1.0.4/Pham.Nhan.Tu.Tien.-.T.p.323.Ch.ng.1822.-.1827.m4a'
+    },
+    {
+        id: 'tap_324',
+        title: 'Tập 324 (Chương 1828 - 1832)',
+        src: 'https://github.com/namtv95it/podcast-app/releases/download/v.1.0.4/Pham.Nhan.Tu.Tien.-.T.p.324.Ch.ng.1828.-.1832.m4a'
+    },
+    {
+        id: 'tap_325',
+        title: 'Tập 325 (Chương 1833 - 1838)',
+        src: 'https://github.com/namtv95it/podcast-app/releases/download/v.1.0.4/Pham.Nhan.Tu.Tien.-.T.p.325.Ch.ng.1833.-.1838.m4a'
+    },
+    {
+        id: 'tap_326',
+        title: 'Tập 326 (Chương 1839 - 1843)',
+        src: 'https://github.com/namtv95it/podcast-app/releases/download/v.1.0.4/Pham.Nhan.Tu.Tien.-.T.p.326.Ch.ng.1839.-.1843.m4a'
+    },
+    {
+        id: 'tap_327',
+        title: 'Tập 327 (Chương 1844 - 1848)',
+        src: 'https://github.com/namtv95it/podcast-app/releases/download/v.1.0.4/Pham.Nhan.Tu.Tien.-.T.p.327.Ch.ng.1844.-.1848.m4a'
+    },
+    {
+        id: 'tap_328',
+        title: 'Tập 328 (Chương 1849 - 1853)',
+        src: 'https://github.com/namtv95it/podcast-app/releases/download/v.1.0.4/Pham.Nhan.Tu.Tien.-.T.p.328.Ch.ng.1849.-.1853.m4a'
+    },
+    {
+        id: 'tap_329',
+        title: 'Tập 329 (Chương 1854 - 1858)',
+        src: 'https://github.com/namtv95it/podcast-app/releases/download/v.1.0.4/Pham.Nhan.Tu.Tien.-.T.p.329.Ch.ng.1854.-.1858.m4a'
+    },
+    {
+        id: 'tap_330',
+        title: 'Tập 330 (Chương 1859 - 1863)',
+        src: 'https://github.com/namtv95it/podcast-app/releases/download/v.1.0.4/Pham.Nhan.Tu.Tien.-.T.p.330.Ch.ng.1859.-.1863.m4a'
+    },
+    {
+        id: 'tap_331',
+        title: 'Tập 331 (Chương 1864 - 1868)',
+        src: 'https://github.com/namtv95it/podcast-app/releases/download/v.1.0.4/Pham.Nhan.Tu.Tien.-.T.p.331.Ch.ng.1864.-.1868.m4a'
+    },
+    {
+        id: 'tap_332',
+        title: 'Tập 332 (Chương 1869 - 1873)',
+        src: 'https://github.com/namtv95it/podcast-app/releases/download/v.1.0.4/Pham.Nhan.Tu.Tien.-.T.p.332.Ch.ng.1869.-.1873.m4a'
+    },
+    {
+        id: 'tap_333',
+        title: 'Tập 333 (Chương 1874 - 1879)',
+        src: 'https://github.com/namtv95it/podcast-app/releases/download/v.1.0.4/Pham.Nhan.Tu.Tien.-.T.p.333.Ch.ng.1874.-.1879.m4a'
+    },
+    {
+        id: 'tap_334',
+        title: 'Tập 334 (Chương 1880 - 1884)',
+        src: 'https://github.com/namtv95it/podcast-app/releases/download/v.1.0.4/Pham.Nhan.Tu.Tien.-.T.p.334.Ch.ng.1880.-.1884.m4a'
+    },
+    {
+        id: 'tap_335',
+        title: 'Tập 335 (Chương 1885 - 1889)',
+        src: 'https://github.com/namtv95it/podcast-app/releases/download/v.1.0.4/Pham.Nhan.Tu.Tien.-.T.p.335.Ch.ng.1885.-.1889.m4a'
+    },
+    {
+        id: 'tap_336',
+        title: 'Tập 336 (Chương 1890 - 1894)',
+        src: 'https://github.com/namtv95it/podcast-app/releases/download/v.1.0.4/Pham.Nhan.Tu.Tien.-.T.p.336.Ch.ng.1890.-.1894.m4a'
+    },
+    {
+        id: 'tap_337',
+        title: 'Tập 337 (Chương 1895 - 1899)',
+        src: 'https://github.com/namtv95it/podcast-app/releases/download/v.1.0.4/Pham.Nhan.Tu.Tien.-.T.p.337.Ch.ng.1895.-.1899.m4a'
+    },
+    {
+        id: 'tap_338',
+        title: 'Tập 338 (Chương 1900 - 1904)',
+        src: 'https://github.com/namtv95it/podcast-app/releases/download/v.1.0.4/Pham.Nhan.Tu.Tien.-.T.p.338.Ch.ng.1900.-.1904.m4a'
+    },
+    {
+        id: 'tap_339',
+        title: 'Tập 339 (Chương 1905 - 1909)',
+        src: 'https://github.com/namtv95it/podcast-app/releases/download/v.1.0.4/Pham.Nhan.Tu.Tien.-.T.p.339.Ch.ng.1905.-.1909.m4a'
+    },
+    {
+        id: 'tap_340',
+        title: 'Tập 340 (Chương 1910 - 1914)',
+        src: 'https://github.com/namtv95it/podcast-app/releases/download/v.1.0.4/Pham.Nhan.Tu.Tien.-.T.p.340.Ch.ng.1910.-.1914.m4a'
     }
 ];
